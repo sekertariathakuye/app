@@ -1,0 +1,24 @@
+{
+  "name": "Maintenance AC",
+  "short_name": "Maintenance AC",
+  "description": "Sistem Manajemen & Perawatan Unit AC",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#b8cef0",
+  "theme_color": "#2f63d8",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/911/911409.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/911/911409.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
