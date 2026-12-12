@@ -1,0 +1,19 @@
+{
+  "name": "Inventaris Paroki Hati Kudus Yesus Tanah Mas",
+  "short_name": "HAKUYE Inventory",
+  "description": "Sistem Pengelolaan Aset Tetap & Sirkulasi Peminjaman Paroki Hati Kudus Yesus Tanah Mas",
+  "start_url": "/app/inventaris/index.html",
+  "scope": "/app/inventaris/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
